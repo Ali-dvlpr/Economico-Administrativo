@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COBAO - Economía</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'cobao-verde':        '#2E7D32',
+                        'cobao-verde-oscuro': '#1B5E20',
+                        'cobao-negro':        '#0D2B0D',
+                        'cobao-dorado':       '#388E3C',
+                        'cobao-fondo':        '#FFFFFF',
+                        'cobao-texto':        '#1A2E1A',
+                        'cobao-verde-claro':  '#E8F5E9',
+                        'cobao-nav-texto':    '#C8E6C9',
+                        'cobao-gris':         '#66BB6A',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-cobao-fondo text-cobao-texto leading-relaxed">
+
+    <!-- ENCABEZADO -->
+    <header class="bg-gradient-to-br from-cobao-verde to-cobao-verde-oscuro text-white py-10 px-5 text-center border-b-[5px] border-cobao-dorado">
+        <div class="flex flex-col items-center">
+            <h1 class="text-3xl font-bold mb-1 tracking-wide drop-shadow-md">Colegio de Bachilleres del Estado de Oaxaca</h1>
+            <h2 class="text-xl font-light text-white opacity-90">Capacitación de Componente Propedéutico: Económico-Administrativo</h2>
+        </div>
+    </header>
+
+    <!-- NAVEGACIÓN -->
+    <nav class="bg-cobao-negro sticky top-0 z-50 flex flex-wrap justify-center shadow-md">
+        <a href="proposito.html"     class="text-cobao-nav-texto no-underline px-5 py-4 font-bold text-sm transition-all duration-300 hover:bg-cobao-dorado hover:text-white">Propósito</a>
+        <a href="economia.html"      class="bg-cobao-dorado text-white px-5 py-4 font-bold text-sm">Economía</a>
+        <a href="matematicas.html"   class="text-cobao-nav-texto no-underline px-5 py-4 font-bold text-sm transition-all duration-300 hover:bg-cobao-dorado hover:text-white">Pensamiento Matemático</a>
+        <a href="estadistica.html"   class="text-cobao-nav-texto no-underline px-5 py-4 font-bold text-sm transition-all duration-300 hover:bg-cobao-dorado hover:text-white">Prob. y Estadística</a>
+        <a href="comunicacion.html"  class="text-cobao-nav-texto no-underline px-5 py-4 font-bold text-sm transition-all duration-300 hover:bg-cobao-dorado hover:text-white">Comunicación y Sociedad</a>
+        <a href="universidades.html" class="text-cobao-nav-texto no-underline px-5 py-4 font-bold text-sm transition-all duration-300 hover:bg-cobao-dorado hover:text-white ml-4 border-l-2 border-white/20">Universidades</a>
+    </nav>
+
+    <!-- CONTENIDO -->
+    <main class="max-w-4xl mx-auto px-5 py-10">
+
+        <section class="bg-white rounded-lg overflow-hidden shadow-md">
+            <div class="bg-cobao-verde text-white px-6 py-4 flex justify-between items-center">
+                <h3 class="text-2xl font-bold">Economía I y II</h3>
+                <span class="bg-cobao-dorado text-white px-3 py-1 rounded-full font-bold text-sm">5° y 6° Semestre</span>
+            </div>
+
+            <div class="p-8">
+                <h4 class="text-cobao-verde mt-2 mb-2 font-bold text-lg border-b-2 border-cobao-verde-claro pb-1">
+                    5º Semestre (Economía I) — Prof. Armando Simón Reyes
+                </h4>
+                <p class="mb-6 text-justify text-[0.95rem] leading-relaxed">
+                    Introducción a los principios fundamentales de la economía enfocados en el problema central de la escasez, las necesidades humanas y los factores de producción (tierra, trabajo, capital y organización). Se profundizó en la microeconomía: la Ley de la Oferta y la Demanda, y la estructura de los sectores productivos de México (primario, secundario y terciario).
+                </p>
+
+                <h4 class="text-cobao-verde mt-4 mb-2 font-bold text-lg border-b-2 border-cobao-verde-claro pb-1">
+                    6º Semestre (Economía II) — Prof. Luis Orozco
+                </h4>
+                <p class="mb-4 text-justify text-[0.95rem] leading-relaxed">
+                    Estudio especializado de la macroeconomía global y nacional. Análisis de indicadores clave de salud financiera como el PIB, la inflación y las tasas de desempleo. Comprende las políticas fiscales y monetarias de Banxico, las finanzas públicas (presupuesto nacional), el comercio exterior y los tratados internacionales. Cuenta con un fuerte enfoque en la realidad regional y debilidades productivas de Oaxaca.
+                </p>
+
+                <hr class="border-0 h-px bg-cobao-verde-claro my-6">
+
+                <h4 class="text-cobao-verde font-bold text-lg mb-3">Temas Principales</h4>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-cobao-fondo rounded-lg p-4 border-l-4 border-cobao-dorado">
+                        <p class="font-semibold text-cobao-verde mb-1">Economía I</p>
+                        <ul class="list-disc list-inside text-sm space-y-1">
+                            <li>Escasez y necesidades humanas</li>
+                            <li>Factores de producción</li>
+                            <li>Ley de Oferta y Demanda</li>
+                            <li>Sectores productivos de México</li>
+                        </ul>
+                    </div>
+                    <div class="bg-cobao-fondo rounded-lg p-4 border-l-4 border-cobao-dorado">
+                        <p class="font-semibold text-cobao-verde mb-1">Economía II</p>
+                        <ul class="list-disc list-inside text-sm space-y-1">
+                            <li>PIB, inflación y desempleo</li>
+                            <li>Política fiscal y monetaria</li>
+                            <li>Comercio exterior y tratados</li>
+                            <li>Economía regional de Oaxaca</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="mt-8 text-center">
+            <a href="index.html" class="inline-block bg-cobao-verde text-white px-6 py-3 rounded-lg font-bold hover:bg-cobao-verde-oscuro transition-colors duration-300">
+                ← Volver al Inicio
+            </a>
+        </div>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="bg-cobao-negro text-cobao-nav-texto text-center py-6 mt-10 border-t-4 border-cobao-dorado">
+        <p class="text-sm">&copy; 2026 Colegio de Bachilleres del Estado de Oaxaca (COBAO). Proyecto Final de Informática y Capacitación.</p>
+    </footer>
+
+</body>
+</html>

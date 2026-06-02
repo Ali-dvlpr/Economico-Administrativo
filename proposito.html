@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COBAO - Propósito del Área</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'cobao-verde':        '#2E7D32',
+                        'cobao-verde-oscuro': '#1B5E20',
+                        'cobao-negro':        '#0D2B0D',
+                        'cobao-dorado':       '#388E3C',
+                        'cobao-fondo':        '#FFFFFF',
+                        'cobao-texto':        '#1A2E1A',
+                        'cobao-verde-claro':  '#E8F5E9',
+                        'cobao-nav-texto':    '#C8E6C9',
+                        'cobao-gris':         '#66BB6A',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-cobao-fondo text-cobao-texto leading-relaxed">
+
+    <!-- ENCABEZADO -->
+    <header class="bg-gradient-to-br from-cobao-verde to-cobao-verde-oscuro text-white py-10 px-5 text-center border-b-[5px] border-cobao-dorado">
+        <div class="flex flex-col items-center">
+            <h1 class="text-3xl font-bold mb-1 tracking-wide drop-shadow-md">Colegio de Bachilleres del Estado de Oaxaca</h1>
+            <h2 class="text-xl font-light text-white opacity-90">Capacitación de Componente Propedéutico: Económico-Administrativo</h2>
+        </div>
+    </header>
+
+    <!-- NAVEGACIÓN -->
+    <nav class="bg-cobao-negro sticky top-0 z-50 flex flex-wrap justify-center shadow-md">
+        <a href="proposito.html"     class="bg-cobao-dorado text-white px-5 py-4 font-bold text-sm">Propósito</a>
+        <a href="economia.html"      class="text-cobao-nav-texto no-underline px-5 py-4 font-bold text-sm transition-all duration-300 hover:bg-cobao-dorado hover:text-white">Economía</a>
+        <a href="matematicas.html"   class="text-cobao-nav-texto no-underline px-5 py-4 font-bold text-sm transition-all duration-300 hover:bg-cobao-dorado hover:text-white">Pensamiento Matemático</a>
+        <a href="estadistica.html"   class="text-cobao-nav-texto no-underline px-5 py-4 font-bold text-sm transition-all duration-300 hover:bg-cobao-dorado hover:text-white">Prob. y Estadística</a>
+        <a href="comunicacion.html"  class="text-cobao-nav-texto no-underline px-5 py-4 font-bold text-sm transition-all duration-300 hover:bg-cobao-dorado hover:text-white">Comunicación y Sociedad</a>
+        <a href="universidades.html" class="text-cobao-nav-texto no-underline px-5 py-4 font-bold text-sm transition-all duration-300 hover:bg-cobao-dorado hover:text-white ml-4 border-l-2 border-white/20">Universidades</a>
+    </nav>
+
+    <!-- CONTENIDO -->
+    <main class="max-w-4xl mx-auto px-5 py-10">
+
+        <section class="bg-white p-10 rounded-lg shadow-sm border-l-[5px] border-cobao-verde">
+            <h3 class="mb-4 text-cobao-verde text-3xl font-bold">Propósito del Área</h3>
+            <p class="text-[0.95rem] leading-relaxed text-justify mb-6">
+                Formar estudiantes con conocimientos sólidos sobre el funcionamiento de los recursos, las finanzas, las organizaciones y la economía global. Prepara las herramientas esenciales para tomar decisiones, emprender proyectos y continuar con estudios superiores en el sector comercial y público.
+            </p>
+
+            <hr class="border-0 h-px bg-cobao-verde-claro my-6">
+
+            <h4 class="text-cobao-verde font-bold text-xl mb-3">¿Qué aprenderás en este componente?</h4>
+            <ul class="list-disc list-inside space-y-2 text-[0.95rem]">
+                <li>Principios fundamentales de la <strong>microeconomía y macroeconomía</strong>.</li>
+                <li>Análisis del <strong>Sistema Financiero Mexicano</strong> y sus reguladores.</li>
+                <li>Herramientas matemáticas aplicadas: <strong>interés simple, compuesto y amortización</strong>.</li>
+                <li>Interpretación de indicadores como <strong>PIB, inflación y desempleo</strong>.</li>
+                <li>Comprensión del entorno económico regional de <strong>Oaxaca</strong>.</li>
+                <li>Desarrollo de competencias para la <strong>toma de decisiones financieras</strong> en contextos familiares, empresariales y gubernamentales.</li>
+            </ul>
+
+            <hr class="border-0 h-px bg-cobao-verde-claro my-6">
+
+            <h4 class="text-cobao-verde font-bold text-xl mb-3">Perfil de Egreso</h4>
+            <p class="text-[0.95rem] leading-relaxed text-justify">
+                Al finalizar el componente propedéutico Económico-Administrativo, el estudiante estará preparado para ingresar a licenciaturas en áreas como Administración, Contaduría, Economía, Finanzas, Negocios Internacionales y carreras afines ofrecidas por las principales universidades del estado de Oaxaca y del país.
+            </p>
+        </section>
+
+        <div class="mt-8 text-center">
+            <a href="index.html" class="inline-block bg-cobao-verde text-white px-6 py-3 rounded-lg font-bold hover:bg-cobao-verde-oscuro transition-colors duration-300">
+                ← Volver al Inicio
+            </a>
+        </div>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="bg-cobao-negro text-cobao-nav-texto text-center py-6 mt-10 border-t-4 border-cobao-dorado">
+        <p class="text-sm">&copy; 2026 Colegio de Bachilleres del Estado de Oaxaca (COBAO). Proyecto Final de Informática y Capacitación.</p>
+    </footer>
+
+</body>
+</html>

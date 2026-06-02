@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COBAO - Universidades</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'cobao-verde':        '#2E7D32',
+                        'cobao-verde-oscuro': '#1B5E20',
+                        'cobao-negro':        '#0D2B0D',
+                        'cobao-dorado':       '#388E3C',
+                        'cobao-fondo':        '#FFFFFF',
+                        'cobao-texto':        '#1A2E1A',
+                        'cobao-verde-claro':  '#E8F5E9',
+                        'cobao-nav-texto':    '#C8E6C9',
+                        'cobao-gris':         '#66BB6A',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-cobao-fondo text-cobao-texto leading-relaxed">
+
+    <!-- ENCABEZADO -->
+    <header class="bg-gradient-to-br from-cobao-verde to-cobao-verde-oscuro text-white py-10 px-5 text-center border-b-[5px] border-cobao-dorado">
+        <div class="flex flex-col items-center">
+            <h1 class="text-3xl font-bold mb-1 tracking-wide drop-shadow-md">Colegio de Bachilleres del Estado de Oaxaca</h1>
+            <h2 class="text-xl font-light text-white opacity-90">Capacitación de Componente Propedéutico: Económico-Administrativo</h2>
+        </div>
+    </header>
+
+    <!-- NAVEGACIÓN -->
+    <nav class="bg-cobao-negro sticky top-0 z-50 flex flex-wrap justify-center shadow-md">
+        <a href="proposito.html"     class="text-cobao-nav-texto no-underline px-5 py-4 font-bold text-sm transition-all duration-300 hover:bg-cobao-dorado hover:text-white">Propósito</a>
+        <a href="economia.html"      class="text-cobao-nav-texto no-underline px-5 py-4 font-bold text-sm transition-all duration-300 hover:bg-cobao-dorado hover:text-white">Economía</a>
+        <a href="matematicas.html"   class="text-cobao-nav-texto no-underline px-5 py-4 font-bold text-sm transition-all duration-300 hover:bg-cobao-dorado hover:text-white">Pensamiento Matemático</a>
+        <a href="estadistica.html"   class="text-cobao-nav-texto no-underline px-5 py-4 font-bold text-sm transition-all duration-300 hover:bg-cobao-dorado hover:text-white">Prob. y Estadística</a>
+        <a href="comunicacion.html"  class="text-cobao-nav-texto no-underline px-5 py-4 font-bold text-sm transition-all duration-300 hover:bg-cobao-dorado hover:text-white">Comunicación y Sociedad</a>
+        <a href="universidades.html" class="bg-cobao-dorado text-white px-5 py-4 font-bold text-sm ml-4 border-l-2 border-white/20">Universidades</a>
+    </nav>
+
+    <!-- CONTENIDO -->
+    <main class="max-w-4xl mx-auto px-5 py-10">
+
+        <h2 class="text-cobao-verde text-center mb-6 text-2xl font-bold">Universidades en Oaxaca</h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            <div class="bg-white rounded-lg p-5 shadow-md border-t-4 border-cobao-dorado hover:shadow-lg transition-shadow duration-300">
+                <h5 class="text-cobao-verde font-bold mb-2">Universidad La Salle Oaxaca</h5>
+                <p class="text-sm">Contaduría Pública y Finanzas, Negocios Internacionales, Administración Turística, Derecho.</p>
+            </div>
+            <div class="bg-white rounded-lg p-5 shadow-md border-t-4 border-cobao-dorado hover:shadow-lg transition-shadow duration-300">
+                <h5 class="text-cobao-verde font-bold mb-2">UABJO</h5>
+                <p class="text-sm">Economía, Contaduría Pública, Administración de Empresas, Negocios y Microfinanzas, Administración Pública.</p>
+            </div>
+            <div class="bg-white rounded-lg p-5 shadow-md border-t-4 border-cobao-dorado hover:shadow-lg transition-shadow duration-300">
+                <h5 class="text-cobao-verde font-bold mb-2">Universidad José Vasconcelos</h5>
+                <p class="text-sm">Administración, Contaduría, Economía, Finanzas, Comercio Internacional, Mercadotecnia.</p>
+            </div>
+            <div class="bg-white rounded-lg p-5 shadow-md border-t-4 border-cobao-dorado hover:shadow-lg transition-shadow duration-300">
+                <h5 class="text-cobao-verde font-bold mb-2">URSE</h5>
+                <p class="text-sm">Administración, Contaduría, Derecho, Comercio Exterior y Finanzas.</p>
+            </div>
+            <div class="bg-white rounded-lg p-5 shadow-md border-t-4 border-cobao-dorado hover:shadow-lg transition-shadow duration-300">
+                <h5 class="text-cobao-verde font-bold mb-2">Instituto Tecnológico de Oaxaca (ITO)</h5>
+                <p class="text-sm">Ingeniería en Administración, Gestión Empresarial, Contaduría.</p>
+            </div>
+            <div class="bg-white rounded-lg p-5 shadow-md border-t-4 border-cobao-dorado hover:shadow-lg transition-shadow duration-300">
+                <h5 class="text-cobao-verde font-bold mb-2">UNISANT / Mesoamericana</h5>
+                <p class="text-sm">Administración de Empresas, Contaduría y Finanzas, Derecho.</p>
+            </div>
+            <div class="bg-white rounded-lg p-5 shadow-md border-t-4 border-cobao-dorado hover:shadow-lg transition-shadow duration-300 sm:col-span-2 lg:col-span-3">
+                <h5 class="text-cobao-verde font-bold mb-2">Universidad del Istmo (Campus Ixtepec)</h5>
+                <p class="text-sm">Administración, Contaduría y Administración Pública. Una gran alternativa para la región sur.</p>
+            </div>
+        </div>
+
+
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="bg-cobao-negro text-cobao-nav-texto text-center py-6 mt-10 border-t-4 border-cobao-dorado">
+        <p class="text-sm">&copy; 2026 Colegio de Bachilleres del Estado de Oaxaca (COBAO). Proyecto Final de Informática y Capacitación.</p>
+    </footer>
+
+</body>
+</html>

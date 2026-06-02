@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COBAO - Inicio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'cobao-verde':        '#2E7D32',
+                        'cobao-verde-oscuro': '#1B5E20',
+                        'cobao-negro':        '#0D2B0D',
+                        'cobao-dorado':       '#388E3C',
+                        'cobao-fondo':        '#FFFFFF',
+                        'cobao-texto':        '#1A2E1A',
+                        'cobao-verde-claro':  '#E8F5E9',
+                        'cobao-nav-texto':    '#C8E6C9',
+                        'cobao-gris':         '#66BB6A',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-cobao-fondo text-cobao-texto leading-relaxed">
+
+    <!-- ENCABEZADO -->
+    <header class="bg-gradient-to-br from-cobao-verde to-cobao-verde-oscuro text-white py-10 px-5 text-center border-b-[5px] border-cobao-dorado">
+        <div class="flex flex-col items-center">
+            <img src="img.jpeg" alt="Logo COBAO" class="max-h-24 mb-4 drop-shadow-lg">
+            <h1 class="text-3xl font-bold mb-1 tracking-wide drop-shadow-md">Colegio de Bachilleres del Estado de Oaxaca</h1>
+            <h2 class="text-xl font-light text-white opacity-90">Capacitación de Componente Propedéutico: Económico-Administrativo</h2>
+        </div>
+    </header>
+
+    <!-- NAVEGACIÓN -->
+    <nav class="bg-cobao-negro sticky top-0 z-50 flex flex-wrap justify-center shadow-md">
+        <a href="proposito.html"     class="text-cobao-nav-texto no-underline px-5 py-4 font-bold text-sm transition-all duration-300 hover:bg-cobao-dorado hover:text-white">Propósito</a>
+        <a href="economia.html"      class="text-cobao-nav-texto no-underline px-5 py-4 font-bold text-sm transition-all duration-300 hover:bg-cobao-dorado hover:text-white">Economía</a>
+        <a href="matematicas.html"   class="text-cobao-nav-texto no-underline px-5 py-4 font-bold text-sm transition-all duration-300 hover:bg-cobao-dorado hover:text-white">Pensamiento Matemático</a>
+        <a href="estadistica.html"   class="text-cobao-nav-texto no-underline px-5 py-4 font-bold text-sm transition-all duration-300 hover:bg-cobao-dorado hover:text-white">Prob. y Estadística</a>
+        <a href="comunicacion.html"  class="text-cobao-nav-texto no-underline px-5 py-4 font-bold text-sm transition-all duration-300 hover:bg-cobao-dorado hover:text-white">Comunicación y Sociedad</a>
+        <a href="universidades.html" class="text-cobao-nav-texto no-underline px-5 py-4 font-bold text-sm transition-all duration-300 hover:bg-cobao-dorado hover:text-white ml-4 border-l-2 border-white/20">Universidades</a>
+    </nav>
+
+    <!-- BIENVENIDA -->
+    <main class="max-w-4xl mx-auto px-5 py-12">
+
+        <!-- Hero de bienvenida -->
+        <section class="bg-white rounded-xl shadow-md overflow-hidden mb-12 border-l-[5px] border-cobao-verde">
+            <div class="bg-cobao-verde px-8 py-5">
+                <h2 class="text-white text-2xl font-bold">Bienvenido al Portal de Capacitación</h2>
+                <p class="text-[#F2F2F2] text-sm mt-1">Área Económico-Administrativa — COBAO</p>
+            </div>
+            <div class="px-8 py-6">
+                <p class="text-[0.95rem] leading-relaxed text-justify">
+                    Este portal concentra toda la información del <strong>Componente Propedéutico Económico-Administrativo</strong> del Colegio de Bachilleres del Estado de Oaxaca. Aquí encontrarás el propósito del área, los contenidos de cada materia del núcleo y las opciones universitarias disponibles para continuar tu formación profesional en el estado.
+                </p>
+            </div>
+        </section>
+
+        <!-- Tarjetas de acceso rápido -->
+        <h2 class="text-cobao-verde text-center text-2xl font-bold mb-8">Explora el Contenido</h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+
+            <a href="proposito.html" class="group bg-white rounded-xl shadow-md border-t-4 border-cobao-verde hover:shadow-xl transition-all duration-300 overflow-hidden">
+                <div class="p-6">
+                    <h3 class="text-cobao-verde font-bold text-lg mb-3 group-hover:underline">Propósito del Área</h3>
+                    <p class="text-sm text-cobao-texto">Conoce el objetivo general del componente propedéutico, las competencias que desarrollarás y el perfil de egreso.</p>
+                    <span class="inline-block mt-4 text-cobao-verde font-semibold text-sm group-hover:text-cobao-dorado transition-colors duration-300">Ver más →</span>
+                </div>
+            </a>
+
+            <a href="economia.html" class="group bg-white rounded-xl shadow-md border-t-4 border-cobao-verde hover:shadow-xl transition-all duration-300 overflow-hidden">
+                <div class="p-6">
+                    <h3 class="text-cobao-verde font-bold text-lg mb-3 group-hover:underline">Economía I y II</h3>
+                    <p class="text-sm text-cobao-texto">Micro y macroeconomía, oferta y demanda, PIB, inflación, política fiscal y el entorno económico de Oaxaca. 5° y 6° semestre.</p>
+                    <span class="inline-block mt-4 text-cobao-verde font-semibold text-sm group-hover:text-cobao-dorado transition-colors duration-300">Ver más →</span>
+                </div>
+            </a>
+
+            <a href="matematicas.html" class="group bg-white rounded-xl shadow-md border-t-4 border-cobao-verde hover:shadow-xl transition-all duration-300 overflow-hidden">
+                <div class="p-6">
+                    <h3 class="text-cobao-verde font-bold text-lg mb-3 group-hover:underline">Pensamiento Matemático</h3>
+                    <p class="text-sm text-cobao-texto">Interés simple y compuesto, tablas de amortización, depreciación de activos y planeación financiera. 5° y 6° semestre.</p>
+                    <span class="inline-block mt-4 text-cobao-verde font-semibold text-sm group-hover:text-cobao-dorado transition-colors duration-300">Ver más →</span>
+                </div>
+            </a>
+
+            <a href="universidades.html" class="group bg-white rounded-xl shadow-md border-t-4 border-cobao-verde hover:shadow-xl transition-all duration-300 overflow-hidden">
+                <div class="p-6">
+                    <h3 class="text-cobao-verde font-bold text-lg mb-3 group-hover:underline">Universidades en Oaxaca</h3>
+                    <p class="text-sm text-cobao-texto">Opciones de educación superior en el estado a las que puedes ingresar al egresar del COBAO: UABJO, La Salle, ITO y más.</p>
+                    <span class="inline-block mt-4 text-cobao-verde font-semibold text-sm group-hover:text-cobao-dorado transition-colors duration-300">Ver más →</span>
+                </div>
+            </a>
+
+            <a href="estadistica.html" class="group bg-white rounded-xl shadow-md border-t-4 border-cobao-verde hover:shadow-xl transition-all duration-300 overflow-hidden">
+                <div class="p-6">
+                    <h3 class="text-cobao-verde font-bold text-lg mb-3 group-hover:underline">Prob. y Estadística</h3>
+                    <p class="text-sm text-cobao-texto">Estadística descriptiva, distribuciones de frecuencia, probabilidad clásica y análisis de datos. Ing. Germán.</p>
+                    <span class="inline-block mt-4 text-cobao-verde font-semibold text-sm group-hover:text-cobao-dorado transition-colors duration-300">Ver más →</span>
+                </div>
+            </a>
+
+            <a href="comunicacion.html" class="group bg-white rounded-xl shadow-md border-t-4 border-cobao-verde hover:shadow-xl transition-all duration-300 overflow-hidden">
+                <div class="p-6">
+                    <h3 class="text-cobao-verde font-bold text-lg mb-3 group-hover:underline">Comunicación y Sociedad</h3>
+                    <p class="text-sm text-cobao-texto">Elementos y tipos de comunicación, lenguaje, medios, sociedad y cultura, y comunicación asertiva.</p>
+                    <span class="inline-block mt-4 text-cobao-verde font-semibold text-sm group-hover:text-cobao-dorado transition-colors duration-300">Ver más →</span>
+                </div>
+            </a>
+
+        </div>
+
+        <!-- Galería de Imágenes -->
+        <section class="mt-14 bg-white rounded-xl shadow-md border-l-[5px] border-cobao-verde overflow-hidden">
+            <div class="bg-cobao-verde px-8 py-5">
+                <h2 class="text-white text-2xl font-bold">Galería de Imágenes</h2>
+            </div>
+            <div class="px-8 py-8">
+                <div class="grid grid-cols-3 gap-6 justify-center">
+                    <div class="flex justify-center">
+                        <img src="ok.jpeg" alt="Foto de los integrantes" class="w-32 h-auto rounded-lg shadow-md">
+                    </div>
+                    <div class="flex justify-center">
+                        <img src="foto5.jpeg" alt="Imagen 1" class="w-32 h-auto rounded-lg shadow-md">
+                    </div>
+                    <div class="flex justify-center">
+                        <img src="foto6.jpeg" alt="Imagen 2" class="w-32 h-auto rounded-lg shadow-md">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="bg-cobao-negro text-cobao-nav-texto text-center py-6 mt-10 border-t-4 border-cobao-dorado">
+        <p class="text-sm">&copy; 2026 Colegio de Bachilleres del Estado de Oaxaca (COBAO). Proyecto Final de Informática y Capacitación.</p>
+    </footer>
+
+</body>
+</html>
